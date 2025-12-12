@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>روز مادر مبارک</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Vazir', Arial, sans-serif;
+            background: linear-gradient(135deg, #fff1f7 0%, #f7a9c4 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #333;
+            overflow-x: hidden;
+        }
+        
+        .card {
+            width: 90%;
+            max-width: 800px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            position: relative;
+            margin: 30px 0;
+            transition: all 0.5s ease;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #d84d7b 0%, #f78bbd 100%);
+            color: white;
+            padding: 35px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header h1 {
+            font-size: 2.4rem;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 2;
+            font-weight: bold;
+        }
+        
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .content {
+            padding: 30px;
+            position: relative;
+        }
+        
+        .message {
+            font-size: 1.15rem;
+            line-height: 2;
+            margin-bottom: 25px;
+            text-align: justify;
+        }
+        
+        .signature {
+            text-align: left;
+            font-style: italic;
+            margin-top: 30px;
+            color: #b83863;
+            font-size: 1.1rem;
+        }
+        
+        .flowers {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        .flower {
+            position: absolute;
+            font-size: 1.4rem;
+            animation: float linear infinite;
+            opacity: 0;
+        }
+        
+        @keyframes float {
+            0% {
+                transform: translateY(100px) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.7;
+            }
+            90% {
+                opacity: 0.7;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff6ea5 0%, #d94873 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            margin-top: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s;
+            border: none;
+            font-family: 'Vazir';
+            font-size: 1.05rem;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .hidden-message {
+            display: none;
+            background: rgba(255, 240, 247, 0.95);
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 25px;
+            animation: fadeIn 1s;
+            font-size: 1.1rem;
+            line-height: 1.9;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="header">
+            <div class="flowers" id="flowers"></div>
+            <h1>روز مادر مبارک</h1>
+            <p>به بانوی نجیب و مهربان زندگی‌ام</p>
+        </div>
+        
+        <div class="content">
+            <div class="message">
+                <p>
+                    مادر عزیزم،  
+                    هر واژه‌ای برای توصیف بزرگی تو کوچک است. تو سرچشمۀ مهر، صبر و آرامشی هستی که زندگی را زیباتر و مسیر را هموارتر می‌کند.
+                </p>
+                
+                <p>
+                    در نگاه مهربانت، در آغوش گرم و صدای آرامت، همیشه امن‌ترین خانه دنیا بوده است.  
+                    تو نه فقط مادر من، که ستون استوار زندگی، الهام‌بخش روزهای سخت و چراغ روشن لحظه‌های تاریک من هستی.
+                </p>
+                
+                <p>
+                    از تو آموختم چگونه با قلبی آرام و باوری محکم قدم بردارم.  
+                    هر آنچه امروز هستم، بر دوش مهربانی‌ها و فداکاری‌های تو بنا شده است.
+                </p>
+
+                <p style="text-align:center; color:#c23f6d; font-weight:bold;">
+                    مادر جان، بودنت زیباترین نعمت زندگی من است.
+                </p>
+            </div>
+            
+            <button class="btn" onclick="showMessage()">نمایش پیام ویژه</button>
+            
+            <div id="hiddenMessage" class="hidden-message">
+                <h3 style="color:#b22f5a; margin-bottom:15px;">به مادرم</h3>
+                <p>
+                    امروز که روز توست، می‌خواهم بگویم:  
+                    تمام لحظه‌های خوب زندگی‌ام از عشق تو جان گرفته است.  
+                    دعای خیرت همراه همیشگی قدم‌هایم بوده و خواهد بود.  
+                    دوستت دارم؛ با تمام احترام، با تمام آرامش، با تمام قلبم.
+                </p>
+            </div>
+            
+            <div class="signature">
+                <p>با احترام و عشق فراوان،</p>
+                <p>فرزندت محمد متین </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function createFlowers() {
+            const flowersContainer = document.getElementById('flowers');
+            const emojis = ['🌸','🌺','🌷','💮','💐','🌼'];
+            
+            for (let i = 0; i < 20; i++) {
+                const flower = document.createElement('div');
+                flower.className = 'flower';
+                flower.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
+                
+                flower.style.left = Math.random() * 100 + '%';
+                flower.style.top = Math.random() * 100 + '%';
+                
+                const size = Math.random() * 1 + 0.5;
+                flower.style.fontSize = size + 'rem';
+                
+                const duration = Math.random() * 10 + 5;
+                const delay = Math.random() * 5;
+                flower.style.animation = `float ${duration}s linear ${delay}s infinite`;
+                
+                flowersContainer.appendChild(flower);
+            }
+        }
+        
+        function createConfetti() {
+            const colors = ['#d94873', '#f78bbd', '#ffe8f3', '#ffb5d9', '#ff6ea5'];
+            
+            for (let i = 0; i < 100; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    confetti.style.left = Math.random() * 100 + 'vw';
+                    confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                    confetti.style.animationDelay = (Math.random() * 2) + 's';
+                    
+                    document.body.appendChild(confetti);
+                    
+                    setTimeout(() => {
+                        confetti.remove();
+                    }, 5000);
+                }, i * 50);
+            }
+        }
+        
+        function showMessage() {
+            document.getElementById('hiddenMessage').style.display = 'block';
+            document.querySelector('.btn').style.display = 'none';
+            createConfetti();
+        }
+        
+        window.onload = createFlowers;
+    </script>
+</body>
+</html>
